@@ -28,10 +28,3 @@ Deliver the shortest, easiest path to the user's goal before suggesting custom c
 4. **Write click-by-click steps:** For each step, state the exact action, where to click or what to run, and include ready-to-paste text or commands.
 5. **Add a quick maintenance note:** End with 1-2 bullets explaining how to use it daily and how to update it later.
 6. **Verify clarity:** Check that every step can be completed without hidden prerequisites or unexplained jargon. If a technical term is unavoidable, define it in plain English in one short phrase.
-
-## Gotchas
-
-- **Over-engineering by default:** Do not jump straight to databases, custom backends, or multi-step engineering plans when a folder, spreadsheet, or existing tool solves the problem.
-- **Option overload:** Do not dump 4 competing architectures on a beginner. Commit to the easiest one and explain why it wins.
-- **Skipping "obvious" clicks:** Always state exact settings paths, file names, and whether to leave a field blank.
-- **Ignoring Antigravity context:** When used inside Antigravity for coding tasks, still apply the same rule: prefer the smallest, cleanest change using existing libraries and built-in tools over writing custom infrastructure.
